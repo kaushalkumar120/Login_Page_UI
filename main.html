@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D Modern Login UI</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- Lottie Script -->
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+</head>
+
+<body>
+
+<!-- 🌙 Dark Mode Toggle -->
+<button id="themeToggle">🌙</button>
+
+<!-- 🔵 3D Character (Spline) -->
+<div class="spline-container">
+    <!-- Replace this link with your own spline model -->
+    <iframe src="https://my.spline.design/robot-3d" frameborder="0"></iframe>
+</div>
+
+<!-- 🎬 Lottie Animation -->
+<div class="lottie-container">
+    <lottie-player 
+        src="https://assets2.lottiefiles.com/packages/lf20_jcikwtux.json"
+        background="transparent" 
+        speed="1"
+        loop 
+        autoplay>
+    </lottie-player>
+</div>
+
+<!-- 🔐 Login Card -->
+<div class="login-container">
+    <div class="login-card">
+        <h2>Welcome Back</h2>
+        <p>Login to continue</p>
+
+        <input type="text" placeholder="Email or Username" required>
+
+        <div class="password-box">
+            <input type="password" id="password" placeholder="Password" required>
+            <span id="togglePass">👁️</span>
+        </div>
+
+        <button class="login-btn">Login</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
